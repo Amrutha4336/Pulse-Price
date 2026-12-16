@@ -1,0 +1,9 @@
+[project]
+name = "pulseprice"
+version = "0.1.0"
+description = "PulsePrice: Real-Time Price Drop Alert System (Amazon SDLC & AI-DLC Assignment)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
